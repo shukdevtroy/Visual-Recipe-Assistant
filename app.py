@@ -559,11 +559,9 @@ body {
     padding-bottom: 10px;
 }
 .image-upload-container {
-    border: 2px dashed rgba(44, 120, 108, 0.4);
     padding: 40px;
     text-align: center;
-    background-color: rgba(44, 120, 108, 0.05);
-    border-radius: 8px;
+    background-color: white;
     transition: all 0.3s ease;
 }
 .image-upload-container:hover {
@@ -766,7 +764,7 @@ with gr.Blocks(css=custom_css) as app:
                     visible=False
                 )
                 
-                gr.HTML('<h3 class="section-header2">Recipe Preferences</h3>')
+                gr.HTML('<br><br><h3 class="section-header2">Recipe Preferences</h3>')
                 with gr.Row():
                     num_recipes = gr.Slider(
                         minimum=1, 
