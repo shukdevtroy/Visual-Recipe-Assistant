@@ -275,7 +275,7 @@ button.primary-button:hover {
     border-radius: 50%;
     width: 60px;
     height: 60px;
-    animation: spin 60s linear infinite;
+    animation: spin 1s linear infinite;
 }
 @keyframes spin {
     0% { transform: rotate(0deg); }
