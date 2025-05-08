@@ -99,7 +99,7 @@ def get_recipe_suggestions(api_key, image_paths, num_recipes=3, dietary_restrict
                 {"role": "system", "content": system_prompt},
                 {"role": "user", "content": user_prompt}
             ],
-            max_tokens=2048,
+            max_tokens=20000, #2048
             temperature=0.7
         )
         
