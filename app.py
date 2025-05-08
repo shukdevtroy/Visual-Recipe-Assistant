@@ -358,23 +358,22 @@ html_footer = """
         if (submitBtn) {
             submitBtn.addEventListener('click', function() {
                 showLoading();
-                setTimeout(function() {
-                    const output = document.querySelector('.recipe-output');
+                const output = document.querySelector('.recipe-output');
+
+                // Check every second for output content
+                const checkInterval = setInterval(function() {
                     if (output && output.textContent.trim().length > 0) {
                         hideLoading();
-                    } else {
-                        const checkInterval = setInterval(function() {
-                            if (output && output.textContent.trim().length > 0) {
-                                hideLoading();
-                                clearInterval(checkInterval);
-                            }
-                        }, 1000);
-                        setTimeout(function() {
-                            hideLoading();
-                            clearInterval(checkInterval);
-                        }, 30000);
+                        clearInterval(checkInterval);
+                        clearTimeout(forceHideTimeout);
                     }
-                }, 3000);
+                }, 60000);
+
+                // Force hide after 120 seconds
+                const forceHideTimeout = setTimeout(function() {
+                    hideLoading();
+                    clearInterval(checkInterval);
+                }, 120000); // 120000 milliseconds = 120 seconds
             });
         }
     });
