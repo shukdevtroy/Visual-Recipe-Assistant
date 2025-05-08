@@ -528,7 +528,7 @@ body {
 }
 .app-subtitle {
     font-size: 1.3em;
-    font-weight: 300;
+    font-weight: 400;
     max-width: 800px;
     margin: 0 auto;
 }
