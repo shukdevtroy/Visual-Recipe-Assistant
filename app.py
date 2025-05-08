@@ -704,7 +704,7 @@ html_footer = """
         <p>Upload multiple ingredient images for more creative recipe combinations</p>
         <div class="footer-links">
             <a href="#" onclick="document.getElementById('how-to-use').scrollIntoView({ behavior: 'smooth' }); return false;">How It Works</a>
-            <a href="#" target="_blank">Contact Us</a>
+            <a href="https://api.whatsapp.com/send/?phone=%2B8801719296601&text&type=phone_number&app_absent=0" target="_blank">Contact Us</a>
         </div>
     </div>
 </div>
