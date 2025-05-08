@@ -375,7 +375,7 @@ with gr.Blocks(css=custom_css) as app:
     
     with gr.Row():
         with gr.Column(scale=1):
-            with gr.Box(elem_classes="input-section"):
+            with gr.Group(elem_classes="input-section"):
                 gr.HTML("<h3>🔑 API Configuration</h3>")
                 api_key_input = gr.Textbox(
                     label="Together API Key", 
@@ -434,7 +434,7 @@ with gr.Blocks(css=custom_css) as app:
                 submit_button = gr.Button("Get Recipe Suggestions", elem_classes="primary-button")
         
         with gr.Column(scale=1):
-            with gr.Box(elem_classes="output-section"):
+            with gr.Group(elem_classes="output-section"):
                 gr.HTML("<h3>🍽️ Your Personalized Recipes</h3>")
                 output = gr.Markdown(elem_classes="recipe-output")
     
