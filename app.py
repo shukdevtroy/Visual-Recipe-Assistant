@@ -491,10 +491,10 @@ custom_css = """
 :root {
     --primary-color: #2C786C;     /* Rich teal */
     --primary-light: #40A799;     /* Lighter teal for hover */
-    --secondary-color: #4BB543;  /* Fresh green */
-    --accent-color: #F0A500;  /* Golden yellow */
-    --background-color: #F4F4F9;  /* Light grayish background */
-    --text-color: #333333;  /* Dark gray text */
+    --secondary-color: #F58634;   /* Warm orange */
+    --accent-color: #FAB95B;      /* Soft amber */
+    --background-color: #F8F9FA;  /* Clean off-white */
+    --text-color: #2A2D34;        /* Deep charcoal */
     --card-background: #FFFFFF;  /* White for cards */
     --border-radius: 12px;
     --font-family: 'Poppins', sans-serif;
