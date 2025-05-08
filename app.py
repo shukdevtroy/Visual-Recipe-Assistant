@@ -598,6 +598,7 @@ button.download-button {
     gap: 8px;
     margin-left: auto;
     margin-right: auto;
+    margin-bottom: 25px !important;
 }
 button.download-button:hover {
     background-color: #3da037;
@@ -778,7 +779,7 @@ with gr.Blocks(css=custom_css) as app:
             with gr.Group(elem_classes="output-section"):
                 gr.HTML('<h3 class="section-header">Your Personalized Recipes</h3>')
                 output = gr.HTML(elem_classes="recipe-output")
-                download_button = gr.Button("📥 Download Recipes as HTML", elem_classes="download-button", visible=False, elem_id="download-button")
+                download_button = gr.Button("📥 Download Recipes as HTML (Click on it", elem_classes="download-button", visible=False, elem_id="download-button")
     
     gr.HTML(html_footer)
     
