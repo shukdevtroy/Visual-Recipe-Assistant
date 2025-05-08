@@ -185,9 +185,15 @@ body {
     border-bottom: 2px solid var(--primary-color);
     padding-bottom: 10px;
 }
+.section-header2 {
+    font-size: 1.6em;
+    font-weight: 600;
+    color: var(--text-color);
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 10px;
+}
 .image-upload-container {
     border: 2px dashed var(--secondary-color);
-    border-radius: var(--border-radius);
     padding: 40px;
     text-align: center;
     background-color: rgba(75, 181, 67, 0.1);
@@ -352,23 +358,20 @@ html_footer = """
         if (submitBtn) {
             submitBtn.addEventListener('click', function() {
                 showLoading();
-                setTimeout(function() {
-                    const output = document.querySelector('.recipe-output');
+                const output = document.querySelector('.recipe-output');
+                // Check every second for output content
+                const checkInterval = setInterval(function() {
                     if (output && output.textContent.trim().length > 0) {
                         hideLoading();
-                    } else {
-                        const checkInterval = setInterval(function() {
-                            if (output && output.textContent.trim().length > 0) {
-                                hideLoading();
-                                clearInterval(checkInterval);
-                            }
-                        }, 1000);
-                        setTimeout(function() {
-                            hideLoading();
-                            clearInterval(checkInterval);
-                        }, 30000);
+                        clearInterval(checkInterval);
+                        clearTimeout(forceHideTimeout);
                     }
-                }, 3000);
+                }, 60000);
+                // Force hide after 120 seconds
+                const forceHideTimeout = setTimeout(function() {
+                    hideLoading();
+                    clearInterval(checkInterval);
+                }, 120000); // 120000 milliseconds = 120 seconds
             });
         }
     });
@@ -406,7 +409,7 @@ with gr.Blocks(css=custom_css) as app:
                     visible=False
                 )
                 
-                gr.HTML('<h3 class="section-header">Recipe Preferences</h3>')
+                gr.HTML('<h3 class="section-header2">Recipe Preferences</h3>')
                 with gr.Row():
                     num_recipes = gr.Slider(
                         minimum=1, 
