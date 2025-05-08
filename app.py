@@ -664,7 +664,7 @@ button.download-button:hover {
     margin-bottom: 10px;
 }
 .footer {
-    background-color: var(--card-background);
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
     padding: 40px 20px;
     text-align: center;
     color: var(--text-color);
@@ -678,7 +678,7 @@ button.download-button:hover {
 }
 .footer-brand {
     font-weight: 700;
-    color: var(--primary-color);
+    color: navajowhite;
 }
 .footer-links a {
     color: var(--secondary-color);
