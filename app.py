@@ -764,7 +764,7 @@ with gr.Blocks(css=custom_css) as app:
                     visible=False
                 )
                 
-                gr.HTML('<br><br><h3 class="section-header2">Recipe Preferences</h3>')
+                gr.HTML('<h3 class="section-header2">Recipe Preferences</h3>')
                 with gr.Row():
                     num_recipes = gr.Slider(
                         minimum=1, 
