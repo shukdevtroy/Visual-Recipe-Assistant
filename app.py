@@ -185,6 +185,15 @@ body {
     border-bottom: 2px solid var(--primary-color);
     padding-bottom: 10px;
 }
+.section-header2 {
+    font-size: 1.6em;
+    font-weight: 600;
+    color: var(--text-color);
+    margin-bottom: 20px;
+    margin-top: 20px;
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 10px;
+}
 .image-upload-container {
     border: 2px dashed var(--secondary-color);
     border-radius: var(--border-radius);
@@ -406,7 +415,7 @@ with gr.Blocks(css=custom_css) as app:
                     visible=False
                 )
                 
-                gr.HTML('<h3 class="section-header">Recipe Preferences</h3>')
+                gr.HTML('<h3 class="section-header2">Recipe Preferences</h3>')
                 with gr.Row():
                     num_recipes = gr.Slider(
                         minimum=1, 
