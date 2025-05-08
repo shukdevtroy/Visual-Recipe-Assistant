@@ -681,13 +681,13 @@ button.download-button:hover {
     color: navajowhite;
 }
 .footer-links a {
-    color: var(--secondary-color);
+    color: white;
     text-decoration: none;
     margin: 0 15px;
     transition: color 0.3s ease;
 }
 .footer-links a:hover {
-    color: var(--primary-color);
+    color: var(--secondary-color);
 }
 """
 
