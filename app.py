@@ -696,24 +696,6 @@ html_header = """
 </div>
 """
 
-with gr.Accordion("How to Use This App", open=False, elem_id="how-to-use"):
-        gr.Markdown(""" 
-        ### Getting Started:
-        1. Enter your OpenAI API key in the field below and click "Set API Key"
-        2. Upload multiple PDF research papers (2 or more recommended)
-        3. Enter your review question or topic
-        4. Check the "Include Tables" option if you want the review to include comparison tables
-        5. Click "Generate Systematic Review" to start the process
-        6. After generation, you can download the review as HTML
-        
-        ### Tips for Best Results:
-        - Upload papers that are related to the same research topic or field
-        - Be specific in your review question to get more focused results
-        - The generated review will follow a systematic structure including research field identification, data extraction, analysis, and conclusions
-        - The more papers you upload, the more comprehensive the review will be
-        - The review will be formatted as a professional academic paper with proper sections and citations
-        """)
-
 html_footer = """
 <div class="footer">
     <div class="footer-content">
@@ -730,6 +712,24 @@ html_footer = """
 
 with gr.Blocks(css=custom_css) as app:
     gr.HTML(html_header)
+
+    with gr.Accordion("How to Use This App", open=False, elem_id="how-to-use"):
+        gr.Markdown(""" 
+        ### Getting Started:
+        1. Enter your OpenAI API key in the field below and click "Set API Key"
+        2. Upload multiple PDF research papers (2 or more recommended)
+        3. Enter your review question or topic
+        4. Check the "Include Tables" option if you want the review to include comparison tables
+        5. Click "Generate Systematic Review" to start the process
+        6. After generation, you can download the review as HTML
+        
+        ### Tips for Best Results:
+        - Upload papers that are related to the same research topic or field
+        - Be specific in your review question to get more focused results
+        - The generated review will follow a systematic structure including research field identification, data extraction, analysis, and conclusions
+        - The more papers you upload, the more comprehensive the review will be
+        - The review will be formatted as a professional academic paper with proper sections and citations
+        """)
     
     # Store the generated html file path for download
     html_file_path = gr.State(None)
