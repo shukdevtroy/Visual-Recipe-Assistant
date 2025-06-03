@@ -1,0 +1,5 @@
+together
+requests
+pillow
+pycryptodome
+python-dotenv
